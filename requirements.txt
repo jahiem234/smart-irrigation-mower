@@ -1,0 +1,4 @@
+pyserial
+python-dotenv
+requests
+RPi.GPIO; sys_platform == "linux"
