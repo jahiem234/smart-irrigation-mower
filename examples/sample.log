@@ -1,0 +1,75 @@
+[2025-08-10 18:35:21] Row saved #0
+[2025-08-10 18:35:22] Boundary detected -> stop mower, deploy probe.
+[2025-08-10 18:35:22] [MOCK] Actuator DOWN
+[2025-08-10 18:35:23] [MOCK] Actuator UP
+[2025-08-10 18:35:23] Row saved #1
+[2025-08-10 18:35:24] Boundary detected -> stop mower, deploy probe.
+[2025-08-10 18:35:24] [MOCK] Actuator DOWN
+[2025-08-10 18:35:25] [MOCK] Actuator UP
+[2025-08-10 18:35:26] Row saved #2
+[2025-08-10 18:35:27] Row saved #3
+[2025-08-10 18:35:28] Boundary detected -> stop mower, deploy probe.
+[2025-08-10 18:35:28] [MOCK] Actuator DOWN
+[2025-08-10 18:35:28] Avg moisture (3): 0.313
+[2025-08-10 18:35:28] [MOCK] Valves CLOSE for ids [0, 1, 2, 3, 4]
+[2025-08-10 18:35:28] Valves closed (threshold or cooldown).
+[2025-08-10 18:35:28] [MOCK] Actuator UP
+[2025-08-10 18:35:29] Row saved #4
+[2025-08-10 18:35:30] Boundary detected -> stop mower, deploy probe.
+[2025-08-10 18:35:30] [MOCK] Actuator DOWN
+[2025-08-10 18:35:30] Avg moisture (3): 0.281
+[2025-08-10 18:35:30] [MOCK] Valves OPEN for ids [0, 1, 2, 3, 4]
+[2025-08-10 18:35:30] Valves opened.
+[2025-08-10 18:35:31] [MOCK] Actuator UP
+[2025-08-10 18:35:31] Row saved #5
+[2025-08-10 18:35:32] [MOCK] Demo complete. Exiting.
+[2025-08-10 19:06:56] Boundary detected -> stop mower, deploy probe.
+[2025-08-10 19:06:56] [MOCK] Actuator DOWN
+[2025-08-10 19:06:57] [MOCK] Actuator UP
+[2025-08-10 19:06:57] Row saved #0
+[2025-08-10 19:06:58] Row saved #1
+[2025-08-10 19:06:59] Row saved #2
+[2025-08-10 19:07:00] Row saved #3
+[2025-08-10 19:07:01] Boundary detected -> stop mower, deploy probe.
+[2025-08-10 19:07:01] [MOCK] Actuator DOWN
+[2025-08-10 19:07:02] [MOCK] Actuator UP
+[2025-08-10 19:07:03] Row saved #4
+[2025-08-10 19:07:04] Boundary detected -> stop mower, deploy probe.
+[2025-08-10 19:07:04] [MOCK] Actuator DOWN
+[2025-08-10 19:07:04] Avg moisture (3): 0.390
+[2025-08-10 19:07:04] [MOCK] Valves CLOSE for ids [0, 1, 2, 3, 4]
+[2025-08-10 19:07:04] Valves closed (threshold or cooldown).
+[2025-08-10 19:07:04] [MOCK] Actuator UP
+[2025-08-10 19:07:05] Row saved #5
+[2025-08-10 19:07:06] [MOCK] Demo complete. Exiting.
+[2025-08-10 19:55:38] Boundary detected -> stop mower, deploy probe.
+[2025-08-10 19:55:38] [MOCK] Actuator DOWN
+[2025-08-10 19:55:39] [MOCK] Actuator UP
+[2025-08-10 19:55:40] Row saved #0
+[2025-08-10 19:55:41] Boundary detected -> stop mower, deploy probe.
+[2025-08-10 19:55:41] [MOCK] Actuator DOWN
+[2025-08-10 19:55:41] [MOCK] Actuator UP
+[2025-08-10 19:55:42] Row saved #1
+[2025-08-10 19:55:43] Boundary detected -> stop mower, deploy probe.
+[2025-08-10 19:55:43] [MOCK] Actuator DOWN
+[2025-08-10 19:55:43] Avg moisture (3): 0.296
+[2025-08-10 19:55:43] [MOCK] Valves OPEN for ids [0, 1, 2, 3, 4]
+[2025-08-10 19:55:43] Valves opened.
+[2025-08-10 19:55:44] [MOCK] Actuator UP
+[2025-08-10 19:55:44] Row saved #2
+[2025-08-10 19:55:45] Boundary detected -> stop mower, deploy probe.
+[2025-08-10 19:55:45] [MOCK] Actuator DOWN
+[2025-08-10 19:55:46] Avg moisture (3): 0.244
+[2025-08-10 19:55:46] [MOCK] Valves CLOSE for ids [0, 1, 2, 3, 4]
+[2025-08-10 19:55:46] Valves closed (threshold or cooldown).
+[2025-08-10 19:55:46] [MOCK] Actuator UP
+[2025-08-10 19:55:46] Row saved #3
+[2025-08-10 19:55:47] Row saved #4
+[2025-08-10 19:55:48] Boundary detected -> stop mower, deploy probe.
+[2025-08-10 19:55:48] [MOCK] Actuator DOWN
+[2025-08-10 19:55:49] Avg moisture (3): 0.233
+[2025-08-10 19:55:49] [MOCK] Valves CLOSE for ids [0, 1, 2, 3, 4]
+[2025-08-10 19:55:49] Valves closed (threshold or cooldown).
+[2025-08-10 19:55:49] [MOCK] Actuator UP
+[2025-08-10 19:55:50] Row saved #5
+[2025-08-10 19:55:51] [MOCK] Demo complete. Exiting.

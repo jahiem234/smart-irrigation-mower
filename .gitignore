@@ -1,5 +1,8 @@
-.env
+﻿# python
 __pycache__/
 *.pyc
+
+# local env + artifacts
+.env
 data/
 logs/
